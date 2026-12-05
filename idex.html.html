@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-gumroad-field="name">QR Studio Premium</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    /* Waitlist hide on launch */
+    html[data-gumroad-launched] form[data-gumroad-waitlist] { display: none; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-gradient-to-r from-blue-600 to-cyan-500 text-white text-center py-2.5 px-4 text-xs sm:text-sm font-bold tracking-wide shadow-md">
+    <span>🔥 SPECIAL LAUNCH OFFER</span> • One-Time Payment, Lifetime Access on Gumroad!
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="sticky top-0 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 z-50 px-4 sm:px-8 py-4 flex items-center justify-between max-w-6xl mx-auto">
+    <div class="flex items-center gap-2 font-extrabold text-lg text-slate-900 dark:text-white">
+      <div class="w-8 h-8 rounded-lg bg-blue-600 flex items-center justify-center text-white font-bold">QR</div>
+      <span data-gumroad-field="name">QR Studio Premium</span>
+      <span class="bg-blue-100 dark:bg-blue-900/50 text-blue-600 dark:text-blue-400 text-xs px-2 py-0.5 rounded-full font-bold">PRO</span>
+    </div>
+    <div class="flex items-center gap-4">
+      <button id="themeToggle" class="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:scale-105 transition">
+        <i data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+        <i data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+      </button>
+      <a data-gumroad-action="buy" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-lg shadow-blue-500/25 transition transform hover:-translate-y-0.5 cursor-pointer">
+        Get Access Now
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-8 pt-12 pb-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-7 space-y-6">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-xs font-bold">
+        <i data-lucide="zap" class="w-4 h-4"></i> No Monthly Fees • 100% Client-Side Privacy
+      </div>
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+        Create & Design <span class="bg-gradient-to-r from-blue-600 to-cyan-400 bg-clip-text text-transparent">Stunning QR Codes</span> in Seconds
+      </h1>
+      <p class="text-lg text-slate-600 dark:text-slate-400 leading-relaxed" data-gumroad-field="description">
+        Elevate your brand credibility with high-resolution, print-ready custom QR codes. Packed with 11 formats, bulk generation for up to 50 items, and instant email license activation.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+        <a data-gumroad-action="buy" class="inline-flex items-center justify-center px-8 py-4 rounded-2xl bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white font-extrabold text-base shadow-xl shadow-blue-600/30 transition transform hover:-translate-y-1 cursor-pointer">
+          Get Lifetime Access — <span data-gumroad-field="price">$10.99</span> <span class="line-through opacity-70 ml-2 font-normal text-sm">$19.99</span>
+        </a>
+      </div>
+
+      <div class="flex items-center gap-6 pt-4 text-xs font-semibold text-slate-500 dark:text-slate-400">
+        <span class="flex items-center gap-1.5"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-500"></i> Instant Download</span>
+        <span class="flex items-center gap-1.5"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-500"></i> 3-Device License</span>
+        <span class="flex items-center gap-1.5"><i data-lucide="check-circle" class="w-4 h-4 text-emerald-500"></i> Lifetime Updates</span>
+      </div>
+    </div>
+
+    <!-- Interactive Mockup Card -->
+    <div class="lg:col-span-5">
+      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 shadow-2xl relative overflow-hidden group">
+        <div class="absolute inset-0 bg-gradient-to-br from-blue-500/5 to-cyan-500/5 dark:from-blue-500/10 dark:to-cyan-500/10 pointer-events-none"></div>
+        <div class="bg-slate-900 dark:bg-slate-950 rounded-2xl p-6 text-center text-white border border-slate-800 relative">
+          <div class="w-40 h-40 bg-white rounded-xl mx-auto p-3 flex items-center justify-center shadow-lg mb-4">
+            <svg viewBox="0 0 100 100" class="w-full h-full">
+              <rect width="100" height="100" fill="white"/>
+              <path d="M10 10h30v30H10zM15 15h20v20H15z" fill="#0F172A"/>
+              <path d="M20 20h10v10H20z" fill="#2563EB"/>
+              <path d="M60 10h30v30H60zM65 15h20v20H65z" fill="#0F172A"/>
+              <path d="M70 20h10v10H70z" fill="#2563EB"/>
+              <path d="M10 60h30v30H10zM15 65h20v20H15z" fill="#0F172A"/>
+              <path d="M20 70h10v10H20z" fill="#2563EB"/>
+              <rect x="45" y="45" width="10" height="10" fill="#0F172A"/>
+              <rect x="60" y="45" width="10" height="10" fill="#2563EB"/>
+              <rect x="45" y="60" width="10" height="10" fill="#2563EB"/>
+              <rect x="60" y="75" width="25" height="15" fill="#0F172A"/>
+              <rect x="75" y="60" width="15" height="10" fill="#0F172A"/>
+            </svg>
+          </div>
+          <p class="font-extrabold text-xs tracking-widest text-cyan-400">QR STUDIO PREVIEW</p>
+          <span class="text-slate-400 text-xs mt-1 block">PNG 1024px • Print-Ready A4 PDF</span>
+        </div>
+        <div class="mt-6 text-center">
+          <span class="text-xs font-semibold text-slate-500 dark:text-slate-400" data-gumroad-field="rating">
+            ⭐ 4.9/5 Rating (<span data-gumroad-field="review-count">Be the first to review</span>)
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Grid -->
+  <section class="border-t border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-slate-900/50 py-20 px-4 sm:px-8">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+        <h2 class="text-3xl font-extrabold tracking-tight">Everything You Need in One Studio</h2>
+        <p class="text-slate-600 dark:text-slate-400">Designed for modern creators, agencies, and businesses who want robust tools without monthly subscription fatigue.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:border-blue-500 transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center mb-6">
+            <i data-lucide="palette" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Unlimited Brand Styling</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Customize corner eyes, pixel patterns, custom frames, and precise HEX colors with contrast validation.</p>
+        </div>
+
+        <div class="p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:border-blue-500 transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center mb-6">
+            <i data-lucide="layers" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2">11 Smart QR Formats</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Generate codes for Website URLs, Plain Text, Wi-Fi auto-login, vCard contacts, WhatsApp pre-fills, and socials.</p>
+        </div>
+
+        <div class="p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:border-blue-500 transition">
+          <div class="w-12 h-12 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 flex items-center justify-center mb-6">
+            <i data-lucide="zap" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2">50-Item Bulk Generator</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Paste up to 50 links or entries at once, generate individual high-res QR codes, and download as a ZIP archive.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Box / Final CTA -->
+  <section class="py-20 px-4 sm:px-8 max-w-4xl mx-auto">
+    <div class="bg-gradient-to-br from-slate-900 to-slate-950 text-white rounded-3xl p-8 sm:p-12 text-center shadow-2xl border border-slate-800 relative overflow-hidden">
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
+      
+      <span class="bg-amber-500 text-slate-950 font-extrabold text-xs px-3.5 py-1.5 rounded-full uppercase tracking-wider inline-block mb-6">
+        Lifetime License Deal
+      </span>
+      <h2 class="text-3xl sm:text-4xl font-extrabold mb-4">Pay Once, Own It Forever</h2>
+      <p class="text-slate-400 max-w-lg mx-auto mb-8 text-sm sm:text-base">
+        Get instant access to all features, updates, and templates with a single secure checkout on Gumroad.
+      </p>
+
+      <div class="text-5xl sm:text-6xl font-extrabold mb-8 text-amber-400">
+        <span data-gumroad-field="price">$10.99</span>
+        <span class="text-lg text-slate-400 font-normal line-through ml-3">$19.99</span>
+      </div>
+
+      <a data-gumroad-action="buy" class="inline-flex items-center justify-center w-full sm:w-auto px-10 py-4 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-lg shadow-xl shadow-amber-500/20 transition transform hover:-scale-105 cursor-pointer">
+        I Want This — <span data-gumroad-field="price">$10.99</span>
+      </a>
+      <p class="text-xs text-slate-500 mt-4">Secure checkout powered by Gumroad • Instant download</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 py-12 px-4 text-center text-sm text-slate-500 dark:text-slate-400">
+    <p>&copy; 2026 <span data-gumroad-field="name">QR Studio Premium</span>. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Initialize Lucide icons
+    if (typeof lucide !== 'undefined') {
+      lucide.createIcons();
+    }
+
+    // Dark/Light Theme Toggle
+    const themeToggle = document.getElementById('themeToggle');
+    const htmlEl = document.documentElement;
+
+    themeToggle.addEventListener('click', () => {
+      if (htmlEl.classList.contains('dark')) {
+        htmlEl.classList.remove('dark');
+        localStorage.setItem('theme', 'light');
+      } else {
+        htmlEl.classList.add('dark');
+        localStorage.setItem('theme', 'dark');
+      }
+    });
+
+    // Load saved theme preference
+    if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      htmlEl.classList.add('dark');
+    } else {
+      htmlEl.classList.remove('dark');
+    }
+  </script>
+</body>
+</html>
